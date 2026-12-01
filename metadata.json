@@ -1,0 +1,8 @@
+{
+  "name": "Folio — Quick Note Application",
+  "description": "A focused single-page note-taking workspace with user authentication, a Python backend, and persistent SQLite database storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
